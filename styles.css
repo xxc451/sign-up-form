@@ -1,3 +1,8 @@
+@font-face {
+  font-family: "Norse";
+  src: url("font/Norse-Bold.otf") format("opentype");
+}
+
 /*
   Josh's Custom CSS Reset
   https://www.joshwcomeau.com/css/custom-css-reset/
@@ -77,9 +82,10 @@ body {
   align-items: center;
   justify-content: center;
   color: white;
-  font-size: 5rem;
+  font-size: 6.5rem;
   font-weight: bold;
   margin-top: 40%;
+  font-family: "Norse";
 }
 
 .logo img {
